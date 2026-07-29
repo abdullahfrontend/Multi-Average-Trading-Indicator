@@ -1,5 +1,6 @@
 # Multi Average Trading Indicator
-A Simple Indicator that displays multiple moving averages in one place to help enhance trend analysis.
+A Simple Indicator that displays multiple moving averages in one place to help enhance trend analysis , 
+Written in `Pine Script`
 
 ### Averages Included :
 1. SMA (Simple Moving Average)
